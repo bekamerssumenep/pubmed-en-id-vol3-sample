@@ -1,0 +1,52 @@
+IndoHealth-NLP PubMed Bilingual Medical Corpus EN-ID Vol. 3 — Licence
+Copyright (c) 2026 Moh. Nafik / IndoHealth-NLP
+
+This product is sold in two editions. The edition you purchased determines
+the rights granted below. Source abstracts remain the property of their
+respective authors/publishers and are distributed under their own licences;
+the per-row source licence for every row is listed in the attribution
+manifest included in this package (manifest_atribusi_*.csv: row number,
+PMCID, source licence). Nothing in this licence grants rights beyond what
+the source licence of each row allows.
+
+1. COMMERCIAL EDITION (3,238 pairs)
+   Rows derived only from source articles licensed CC BY, CC0, or CC BY-SA
+   (see manifest). You may use this edition for research, model
+   training/evaluation, and commercial products and services.
+   - Attribution: credit IndoHealth-NLP and retain the attribution manifest;
+     the two CC BY-SA rows remain subject to ShareAlike for adaptations of
+     those rows.
+   - You may NOT redistribute or resell the dataset itself, in whole or in
+     substantial part, as a dataset product.
+
+2. RESEARCH EDITION (3,919 pairs)
+   The Commercial Edition rows plus 681 additional rows derived from
+   CC BY-NC / CC BY-NC-SA source articles (see manifest).
+   - Non-commercial use only: research, education, and non-commercial model
+     training/evaluation. Commercial use of this edition is NOT permitted,
+     because the added rows' source licences forbid commercial purposes.
+   - Attribution as above; CC BY-SA / CC BY-NC-SA rows remain subject to
+     ShareAlike for adaptations of those rows.
+   - You may NOT redistribute or resell the dataset itself, in whole or in
+     substantial part, as a dataset product.
+
+3. FREE SAMPLE (150 pairs) AND GLOSSARY
+   The free sample is drawn only from the Commercial Edition subset
+   (CC BY / CC0 / CC BY-SA sources) and may be used for evaluation and
+   research with attribution to IndoHealth-NLP. The companion glossary is
+   free to use with attribution.
+
+4. EXCLUDED ROWS
+   1,081 of the 5,000 produced rows are NOT included in either edition
+   because their source licences (CC BY-NC-ND, CC BY-ND, or no clear
+   licence) do not permit sharing a translation. They are not licensed to
+   you in any form.
+
+5. NO WARRANTY
+   The dataset is provided "as is", without warranty of any kind. It
+   contains summaries/translations of published abstracts and is not
+   medical advice. Quality control performed is described in the product
+   documentation; minor wording differences may remain.
+
+Source licence texts: https://creativecommons.org/licenses/
+Attribution to source articles: PubMed Central (PMCID per manifest row).

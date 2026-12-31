@@ -1,0 +1,35 @@
+English_Term,Indonesian_Term,Rule_ID,Column
+potong-lintas,potong lintang,R1a,id
+lintas-potong,potong lintang,R1b,id
+lintas-seksional,potong lintang,R2,id
+studi\s+lintas-sektorial,studi potong lintang,R3a,id
+desain\s+lintas-sektorial,desain potong lintang,R3b,id
+Potong\s+Latar,Potong Lintang,R4a,id
+potong\s+latar,potong lintang,R4b,id
+penyakit bawaan mangan,penyakit bawaan pangan,R5,id
+diferensi jenderal,keragaman gender,R6a,id
+identitas\s+seksual\s+dan\s+jenderal,identitas seksual dan gender,R6b,id
+identitas\s+jenderal,identitas gender,R6c,id
+minoritas seksual dan jenderal,minoritas seksual dan gender,R6d,id
+jenderal,gender,R6e,id
+Enkripsi:\s*(?=\d+\s+(?:individu|pasien|peserta)\s+diskrining),Rekrutmen: ,R7,id
+Koesor,Kohort,R8a,id
+koesor,kohort,R8b,id
+pembekuan alga berbahaya,ledakan alga berbahaya,R9,id
+Taut Brain Injury,Traumatic Brain Injury,R10,en
+Klinisintegrasikan,Klinisi perlu mengintegrasikan,R11,id
+Ikhtum Studi,Ikhtisar Studi,R12,id
+RINGKASAN AKADEMIS YANG MELIPUTI,RINGKASAN AKADEMIS KOMPREHENSIF,R13,id
+hipertonis saline,salin hipertonik,B1,id
+mengunyah\s*\(\*mengunyah\*\),mengunyah (*mastication*),B2,id
+dan \(penguatan kapasitas sistem kesehatan,dan (c) penguatan kapasitas sistem kesehatan,B3,id
+men presenting,menghadirkan,B4,id
+Kontra-Measure,Tindakan Penyeimbang,B5a,id
+kontra-measure,tindakan penyeimbang,B5b,id
+Kinesiobagi,Kinesiofobia,Q1a,id
+kinesiobagi,kinesiofobia,Q1b,id
+potong lintas,potong lintang,Q2a,id
+lintas potong,potong lintang,Q2b,id
+Rasionale,Rasional,Q3,id
+ciri kautistik,ciri autistik,Q4,id
+kaya-analisis fungsional,analisis pengayaan fungsional,Q5,id
